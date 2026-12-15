@@ -48,6 +48,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -110,7 +111,7 @@ dependencies {
 	modImplementation "com.terraformersmc:modmenu:16.0.0-rc.1"
 
 	// Dependencies
-	modImplementation("mezz.jei:jei-1.21.10-fabric:26.2.0.30") {transitive = false}
+	modImplementation("mezz.jei:jei-1.21.10-fabric:26.3.0.31") {transitive = false}
 }
 
 def replacements = [
